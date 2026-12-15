@@ -1,0 +1,182 @@
+[
+  {
+    "id": "wk-01",
+    "name": "Wall Push-Up",
+    "level": "pemula",
+    "equipment": ["tembok"],
+    "target_muscles": ["dada", "bahu", "trisep"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 10-12 repetisi",
+    "contraindications": ["pergelangan tangan akut"],
+    "steps": [
+      "Berdiri menghadap tembok berjarak sekitar satu lengan.",
+      "Tempelkan kedua telapak tangan ke tembok sejajar bahu.",
+      "Tekuk siku perlahan hingga dada mendekati tembok, lalu dorong kembali ke posisi awal."
+    ]
+  },
+  {
+    "id": "wk-02",
+    "name": "Chair Squat",
+    "level": "pemula",
+    "equipment": ["kursi"],
+    "target_muscles": ["paha depan", "bokong"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 10-12 repetisi",
+    "contraindications": ["cedera lutut akut"],
+    "steps": [
+      "Berdiri membelakangi kursi kokoh dengan kaki dibuka selebar bahu.",
+      "Turunkan pinggul perlahan hingga bokong menyentuh dudukan kursi tanpa langsung duduk penuh.",
+      "Dorong tumit ke lantai untuk berdiri kembali."
+    ]
+  },
+  {
+    "id": "wk-03",
+    "name": "Glute Bridge",
+    "level": "pemula",
+    "equipment": ["matras", "tanpa alat"],
+    "target_muscles": ["bokong", "hamstring", "core"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 12-15 repetisi",
+    "contraindications": [],
+    "steps": [
+      "Berbaring telentang di matras atau lantai dengan lutut ditekuk dan telapak kaki menapak.",
+      "Angkat pinggul ke atas hingga bahu, pinggul, dan lutut membentuk garis lurus.",
+      "Tahan 1-2 detik di atas sambil mengencangkan bokong, lalu turunkan perlahan."
+    ]
+  },
+  {
+    "id": "wk-04",
+    "name": "Seated Water Bottle Shoulder Press",
+    "level": "pemula",
+    "equipment": ["kursi", "botol air"],
+    "target_muscles": ["bahu", "trisep"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 10-12 repetisi",
+    "contraindications": ["cedera bahu"],
+    "steps": [
+      "Duduk tegak di kursi sambil memegang botol air penuh 1,5L di masing-masing tangan sejajar telinga.",
+      "Dorong kedua botol lurus ke atas hingga lengan hampir lurus.",
+      "Turunkan kembali secara terkontrol ke posisi awal."
+    ]
+  },
+  {
+    "id": "wk-05",
+    "name": "Towel Row",
+    "level": "pemula",
+    "equipment": ["handuk"],
+    "target_muscles": ["punggung atas", "bisep"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 10-12 repetisi",
+    "contraindications": [],
+    "steps": [
+      "Pegang kedua ujung handuk panjang dengan posisi tangan lurus ke depan atau kaitkan di kaki saat duduk.",
+      "Tarik handuk ke arah dada sambil merapatkan tulang belikat dan menjaga ketegangan handuk.",
+      "Tahan 2 detik lalu kembalikan perlahan."
+    ]
+  },
+  {
+    "id": "wk-06",
+    "name": "Push-Up",
+    "level": "menengah",
+    "equipment": ["tanpa alat", "matras"],
+    "target_muscles": ["dada", "bahu", "trisep", "core"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 10-15 repetisi",
+    "contraindications": ["pergelangan tangan", "cedera bahu"],
+    "steps": [
+      "Ambil posisi plank tinggi dengan tangan sedikit lebih lebar dari bahu.",
+      "Turunkan dada mendekati lantai dengan siku membentuk sudut sekitar 45 derajat.",
+      "Dorong lantai kuat hingga lengan kembali lurus."
+    ]
+  },
+  {
+    "id": "wk-07",
+    "name": "Bulgarian Split Squat",
+    "level": "menengah",
+    "equipment": ["kursi"],
+    "target_muscles": ["paha depan", "bokong", "keseimbangan"],
+    "default_duration_min": 12,
+    "sets_reps": "3 set x 8-10 repetisi per kaki",
+    "contraindications": ["cedera lutut"],
+    "steps": [
+      "Berdiri membelakangi kursi, letakkan punggung satu kaki di atas dudukan kursi.",
+      "Tekuk lutut kaki depan hingga paha sejajar lantai sambil menjaga badan tetap tegak.",
+      "Dorong kaki depan untuk kembali berdiri, lalu ganti sisi."
+    ]
+  },
+  {
+    "id": "wk-08",
+    "name": "Forearm Plank",
+    "level": "menengah",
+    "equipment": ["matras", "tanpa alat"],
+    "target_muscles": ["core", "perut", "punggung"],
+    "default_duration_min": 8,
+    "sets_reps": "3 set x 30-45 detik",
+    "contraindications": ["nyeri punggung bawah akut"],
+    "steps": [
+      "Tumpu tubuh pada lengan bawah (siku tepat di bawah bahu) dan ujung jari kaki.",
+      "Jaga tubuh lurus dari kepala hingga tumit tanpa menurunkan pinggul.",
+      "Kencangkan otot perut dan tahan sesuai durasi."
+    ]
+  },
+  {
+    "id": "wk-09",
+    "name": "Water Bottle Bent-Over Row",
+    "level": "menengah",
+    "equipment": ["botol air"],
+    "target_muscles": ["punggung", "bisep"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 12 repetisi",
+    "contraindications": ["nyeri punggung bawah akut"],
+    "steps": [
+      "Berdiri dengan lutut sedikit ditekuk dan condongkan badan sekitar 45 derajat dengan punggung lurus.",
+      "Pegang botol air di kedua tangan lalu tarik ke arah pinggang sambil merapatkan belikat.",
+      "Turunkan botol perlahan dengan kontrol penuh."
+    ]
+  },
+  {
+    "id": "wk-10",
+    "name": "Decline Push-Up",
+    "level": "lanjutan",
+    "equipment": ["kursi"],
+    "target_muscles": ["dada atas", "bahu", "trisep", "core"],
+    "default_duration_min": 12,
+    "sets_reps": "4 set x 10-12 repetisi",
+    "contraindications": ["pergelangan tangan", "cedera bahu"],
+    "steps": [
+      "Letakkan kedua ujung kaki di atas dudukan kursi dan telapak tangan di lantai selebar bahu.",
+      "Turunkan dada mendekati lantai sambil menjaga core tetap kencang.",
+      "Dorong tubuh kembali ke posisi awal secara eksplosif namun terkontrol."
+    ]
+  },
+  {
+    "id": "wk-11",
+    "name": "Pike Push-Up",
+    "level": "lanjutan",
+    "equipment": ["tanpa alat"],
+    "target_muscles": ["bahu", "trisep", "core"],
+    "default_duration_min": 10,
+    "sets_reps": "3 set x 8-12 repetisi",
+    "contraindications": ["cedera bahu", "pergelangan tangan"],
+    "steps": [
+      "Mulai dari posisi V terbalik (pinggul diangkat tinggi ke atas).",
+      "Tekuk siku ke belakang dan turunkan puncak kepala mendekati lantai di depan garis tangan.",
+      "Dorong kembali hingga lengan lurus."
+    ]
+  },
+  {
+    "id": "wk-12",
+    "name": "Burpees",
+    "level": "lanjutan",
+    "equipment": ["tanpa alat"],
+    "target_muscles": ["full body", "kardio"],
+    "default_duration_min": 15,
+    "sets_reps": "4 set x 10 repetisi",
+    "contraindications": ["cedera lutut", "nyeri punggung bawah"],
+    "steps": [
+      "Dari posisi berdiri, turunkan tangan ke lantai dan lompatkan kaki ke belakang ke posisi plank.",
+      "Lompatkan kembali kaki ke depan mendekati tangan.",
+      "Lompat lurus ke atas sambil mengangkat kedua tangan, lalu ulangi."
+    ]
+  }
+]
